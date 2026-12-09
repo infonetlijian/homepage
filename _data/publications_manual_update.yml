@@ -1,3 +1,59 @@
+- id: chen2027qte
+  title: 'QTE: Optimizing End-to-end Throughput with Key-aware Traffic Engineering in QKD Networks'
+  date: '2026-12-09'
+  type: conference
+  publisher: IEEE Conference on Computer Communications (INFOCOM)
+  abbr: INFOCOM
+  year: 2026
+  authors:
+  - Yuxin Chen 
+  - Anbang Shan
+  - Lutong Chen
+  - Jian Li*  
+  - Kaiping Xue* 
+  selected: false
+  tags: []
+  links:
+  - name: DOI
+    url: ''
+  - name: PDF
+    url: ''
+  - name: Code
+    url: ''
+  - name: BibTeX
+    url: ''
+  - name: GB/T 7714
+    url: ''
+- id: wang2026farm
+  title: 'FaRM-ETP: Fidelity-Aware and Memory-Coordinated Entanglement Transport Protocol for Quantum Networks'
+  date: '2026-12-09'
+  type: conference
+  publisher: IEEE Conference on Computer Communications (INFOCOM)
+  abbr: INFOCOM
+  year: 2026
+  authors:
+  - Zhi Wang
+  - Wenbing Xiong
+  - Xiang Jia
+  - Yingpu Nian
+  - Bo Yi 
+  - Jianhui Lv
+  - Jian Li
+  - Saru Kumari
+  - Keqin Li
+  selected: false
+  tags: []
+  links:
+  - name: DOI
+    url: ''
+  - name: PDF
+    url: ''
+  - name: Code
+    url: ''
+  - name: BibTeX
+    url: ''
+  - name: GB/T 7714
+    url: ''
 - id: yan2026pattern
   title: 'A Pattern-Aware Congestion Control Algorithm with Dynamic Resilience in LEO Satellite Networks'
   date: '2026-11-18'
