@@ -1,6 +1,6 @@
 - id: chen2027qte
   title: 'QTE: Optimizing End-to-end Throughput with Key-aware Traffic Engineering in QKD Networks'
-  date: '2026-12-09'
+  date: '2027-05-01'
   type: conference
   publisher: IEEE Conference on Computer Communications (INFOCOM)
   abbr: INFOCOM
@@ -26,7 +26,7 @@
     url: ''
 - id: wang2026farm
   title: 'FaRM-ETP: Fidelity-Aware and Memory-Coordinated Entanglement Transport Protocol for Quantum Networks'
-  date: '2026-12-09'
+  date: '2027-05-01'
   type: conference
   publisher: IEEE Conference on Computer Communications (INFOCOM)
   abbr: INFOCOM
