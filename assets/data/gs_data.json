@@ -1,21 +1,21 @@
 {
   "source": "serpapi",
-  "fetched_at": "2026-12-09T17:34:23.728218+00:00",
+  "fetched_at": "2026-12-11T04:47:23.427337+00:00",
   "author_id": "ZuP2MtEAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ",
   "author_name": "Jian Li",
-  "total_citations": 2849,
+  "total_citations": 2850,
   "raw": {
     "search_metadata": {
-      "id": "6b19911c614eba9aa3a5cb33",
+      "id": "6b1b805bfc924893d194a6ec",
       "status": "Success",
-      "json_endpoint": "https://serpapi.com/searches/FaaPN_LYXxGeqLgsoOm6CtojiK9Xq-5HyoaPRgc4uBw/6b19911c614eba9aa3a5cb33.json",
-      "markdown_endpoint": "https://serpapi.com/searches/FaaPN_LYXxGeqLgsoOm6CtojiK9Xq-5HyoaPRgc4uBw/6b19911c614eba9aa3a5cb33.md",
-      "created_at": "2026-12-09 17:34:20 UTC",
-      "processed_at": "2026-12-09 17:34:20 UTC",
+      "json_endpoint": "https://serpapi.com/searches/MpdybTTR8u27cQgGSKd5LJFLTT6eXRCyupbT8Xq4loU/6b1b805bfc924893d194a6ec.json",
+      "markdown_endpoint": "https://serpapi.com/searches/MpdybTTR8u27cQgGSKd5LJFLTT6eXRCyupbT8Xq4loU/6b1b805bfc924893d194a6ec.md",
+      "created_at": "2026-12-11 04:47:23 UTC",
+      "processed_at": "2026-12-11 04:47:23 UTC",
       "google_scholar_author_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ&hl=en&view_op=list_works",
-      "raw_html_file": "https://serpapi.com/searches/FaaPN_LYXxGeqLgsoOm6CtojiK9Xq-5HyoaPRgc4uBw/6b19911c614eba9aa3a5cb33.html",
-      "total_time_taken": 2.68
+      "raw_html_file": "https://serpapi.com/searches/MpdybTTR8u27cQgGSKd5LJFLTT6eXRCyupbT8Xq4loU/6b1b805bfc924893d194a6ec.html",
+      "total_time_taken": 0.39
     },
     "search_parameters": {
       "engine": "google_scholar_author",
@@ -298,7 +298,7 @@
         "authors": "J Li, Q Jia, K Xue, DSL Wei, N Yu",
         "publication": "IEEE Transactions on Quantum Engineering 3, 1-13, 2022",
         "cited_by": {
-          "value": 47,
+          "value": 48,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3266038597551647746",
           "serpapi_link": "https://serpapi.com/search.json?cites=3266038597551647746&engine=google_scholar&hl=en",
           "cites_id": "3266038597551647746"
@@ -338,8 +338,8 @@
       "table": [
         {
           "citations": {
-            "all": 2849,
-            "since_2021": 2773
+            "all": 2850,
+            "since_2021": 2774
           }
         },
         {
@@ -374,23 +374,23 @@
         },
         {
           "year": 2022,
-          "citations": 204
+          "citations": 205
         },
         {
           "year": 2023,
-          "citations": 298
+          "citations": 297
         },
         {
           "year": 2024,
-          "citations": 561
+          "citations": 560
         },
         {
           "year": 2025,
-          "citations": 770
+          "citations": 772
         },
         {
           "year": 2026,
-          "citations": 827
+          "citations": 825
         }
       ]
     },
@@ -470,7 +470,7 @@
         "author_id": "3iOL6ZkAAAAJ",
         "affiliations": "Computer Science, NC State University",
         "email": "Verified email at ncsu.edu",
-        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=3iOL6ZkAAAAJ&citpid=9"
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=3iOL6ZkAAAAJ&citpid=10"
       },
       {
         "name": "Hancheng Lu",
