@@ -1,21 +1,21 @@
 {
   "source": "serpapi",
-  "fetched_at": "2026-12-11T04:47:23.427337+00:00",
+  "fetched_at": "2026-12-11T06:37:35.649898+00:00",
   "author_id": "ZuP2MtEAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ",
   "author_name": "Jian Li",
   "total_citations": 2850,
   "raw": {
     "search_metadata": {
-      "id": "6b1b805bfc924893d194a6ec",
+      "id": "6b1b9a2d936151f7be3a78e0",
       "status": "Success",
-      "json_endpoint": "https://serpapi.com/searches/MpdybTTR8u27cQgGSKd5LJFLTT6eXRCyupbT8Xq4loU/6b1b805bfc924893d194a6ec.json",
-      "markdown_endpoint": "https://serpapi.com/searches/MpdybTTR8u27cQgGSKd5LJFLTT6eXRCyupbT8Xq4loU/6b1b805bfc924893d194a6ec.md",
-      "created_at": "2026-12-11 04:47:23 UTC",
-      "processed_at": "2026-12-11 04:47:23 UTC",
+      "json_endpoint": "https://serpapi.com/searches/W-Dh1puR9r_zwnO8RUGO7mDuSjbnF09-_vjBl8o9PMU/6b1b9a2d936151f7be3a78e0.json",
+      "markdown_endpoint": "https://serpapi.com/searches/W-Dh1puR9r_zwnO8RUGO7mDuSjbnF09-_vjBl8o9PMU/6b1b9a2d936151f7be3a78e0.md",
+      "created_at": "2026-12-11 06:37:33 UTC",
+      "processed_at": "2026-12-11 06:37:33 UTC",
       "google_scholar_author_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ&hl=en&view_op=list_works",
-      "raw_html_file": "https://serpapi.com/searches/MpdybTTR8u27cQgGSKd5LJFLTT6eXRCyupbT8Xq4loU/6b1b805bfc924893d194a6ec.html",
-      "total_time_taken": 0.39
+      "raw_html_file": "https://serpapi.com/searches/W-Dh1puR9r_zwnO8RUGO7mDuSjbnF09-_vjBl8o9PMU/6b1b9a2d936151f7be3a78e0.html",
+      "total_time_taken": 2.03
     },
     "search_parameters": {
       "engine": "google_scholar_author",
