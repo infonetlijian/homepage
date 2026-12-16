@@ -1,21 +1,21 @@
 {
   "source": "serpapi",
-  "fetched_at": "2026-12-11T06:37:35.649898+00:00",
+  "fetched_at": "2026-12-16T14:01:50.439633+00:00",
   "author_id": "ZuP2MtEAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ",
   "author_name": "Jian Li",
-  "total_citations": 2850,
+  "total_citations": 2868,
   "raw": {
     "search_metadata": {
-      "id": "6b1b9a2d936151f7be3a78e0",
+      "id": "6b2299cdb84bf9b9d503baab",
       "status": "Success",
-      "json_endpoint": "https://serpapi.com/searches/W-Dh1puR9r_zwnO8RUGO7mDuSjbnF09-_vjBl8o9PMU/6b1b9a2d936151f7be3a78e0.json",
-      "markdown_endpoint": "https://serpapi.com/searches/W-Dh1puR9r_zwnO8RUGO7mDuSjbnF09-_vjBl8o9PMU/6b1b9a2d936151f7be3a78e0.md",
-      "created_at": "2026-12-11 06:37:33 UTC",
-      "processed_at": "2026-12-11 06:37:33 UTC",
+      "json_endpoint": "https://serpapi.com/searches/3yYJPv_pCbcg8GZlYOS6y3QqEPPIJT3XTtoUw9lkxIY/6b2299cdb84bf9b9d503baab.json",
+      "markdown_endpoint": "https://serpapi.com/searches/3yYJPv_pCbcg8GZlYOS6y3QqEPPIJT3XTtoUw9lkxIY/6b2299cdb84bf9b9d503baab.md",
+      "created_at": "2026-12-16 14:01:49 UTC",
+      "processed_at": "2026-12-16 14:01:49 UTC",
       "google_scholar_author_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ&hl=en&view_op=list_works",
-      "raw_html_file": "https://serpapi.com/searches/W-Dh1puR9r_zwnO8RUGO7mDuSjbnF09-_vjBl8o9PMU/6b1b9a2d936151f7be3a78e0.html",
-      "total_time_taken": 2.03
+      "raw_html_file": "https://serpapi.com/searches/3yYJPv_pCbcg8GZlYOS6y3QqEPPIJT3XTtoUw9lkxIY/6b2299cdb84bf9b9d503baab.html",
+      "total_time_taken": 1.0
     },
     "search_parameters": {
       "engine": "google_scholar_author",
@@ -60,7 +60,7 @@
         "authors": "J Li, M Wang, K Xue, R Li, N Yu, Q Sun, J Lu",
         "publication": "IEEE Transactions on Communications 70 (10), 6748-6763, 2022",
         "cited_by": {
-          "value": 207,
+          "value": 208,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1242018360737215654",
           "serpapi_link": "https://serpapi.com/search.json?cites=1242018360737215654&engine=google_scholar&hl=en",
           "cites_id": "1242018360737215654"
@@ -74,7 +74,7 @@
         "authors": "J Li, H Lu, K Xue, Y Zhang",
         "publication": "IEEE Transactions on Vehicular Technology 68 (6), 6009-6021, 2019",
         "cited_by": {
-          "value": 189,
+          "value": 190,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=64444860288498711",
           "serpapi_link": "https://serpapi.com/search.json?cites=64444860288498711&engine=google_scholar&hl=en",
           "cites_id": "64444860288498711"
@@ -88,7 +88,7 @@
         "authors": "Z Li, K Xue, J Li, L Chen, R Li, Z Wang, N Yu, DSL Wei, Q Sun, J Lu",
         "publication": "IEEE Communications Surveys & Tutorials 25 (4), 2133-2189, 2023",
         "cited_by": {
-          "value": 187,
+          "value": 189,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10419631633335102973",
           "serpapi_link": "https://serpapi.com/search.json?cites=10419631633335102973&engine=google_scholar&hl=en",
           "cites_id": "10419631633335102973"
@@ -102,7 +102,7 @@
         "authors": "J Li, K Xue, DSL Wei, J Liu, Y Zhang",
         "publication": "IEEE Transactions on Wireless Communications 19 (4), 2367-2381, 2020",
         "cited_by": {
-          "value": 160,
+          "value": 161,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9198512611683145971",
           "serpapi_link": "https://serpapi.com/search.json?cites=9198512611683145971&engine=google_scholar&hl=en",
           "cites_id": "9198512611683145971"
@@ -116,7 +116,7 @@
         "authors": "J Li, K Xue, J Liu, Y Zhang",
         "publication": "IEEE Wireless Communications Letters 9 (11), 1904-1908, 2020",
         "cited_by": {
-          "value": 124,
+          "value": 125,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18404178649641265770",
           "serpapi_link": "https://serpapi.com/search.json?cites=18404178649641265770&engine=google_scholar&hl=en",
           "cites_id": "18404178649641265770"
@@ -172,7 +172,7 @@
         "authors": "Y Xing, K Xue, Y Zhang, J Han, J Li, J Liu, R Li",
         "publication": "IEEE Transactions on Wireless Communications 20 (11), 7230-7242, 2021",
         "cited_by": {
-          "value": 72,
+          "value": 73,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11661051452133058601",
           "serpapi_link": "https://serpapi.com/search.json?cites=11661051452133058601&engine=google_scholar&hl=en",
           "cites_id": "11661051452133058601"
@@ -242,7 +242,7 @@
         "authors": "M Li, X Luo, K Xue, Y Xue, W Sun, J Li",
         "publication": "IEEE Transactions on Information Forensics and Security 19, 5911-5924, 2024",
         "cited_by": {
-          "value": 54,
+          "value": 55,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12629304879438369607",
           "serpapi_link": "https://serpapi.com/search.json?cites=12629304879438369607&engine=google_scholar&hl=en",
           "cites_id": "12629304879438369607"
@@ -270,7 +270,7 @@
         "authors": "Y Sun, L Zhang, L Guo, J Li, D Niyato, Y Fang",
         "publication": "IEEE Communications Magazine 63 (4), 207-213, 2024",
         "cited_by": {
-          "value": 50,
+          "value": 51,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2735487197186852063",
           "serpapi_link": "https://serpapi.com/search.json?cites=2735487197186852063&engine=google_scholar&hl=en",
           "cites_id": "2735487197186852063"
@@ -284,7 +284,7 @@
         "authors": "Z Wang, J Li, K Xue, DSL Wei, R Li, N Yu, Q Sun, J Lu",
         "publication": "IEEE Transactions on Network Science and Engineering 11 (1), 380-391, 2023",
         "cited_by": {
-          "value": 50,
+          "value": 51,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15727405056602521194",
           "serpapi_link": "https://serpapi.com/search.json?cites=15727405056602521194&engine=google_scholar&hl=en",
           "cites_id": "15727405056602521194"
@@ -338,8 +338,8 @@
       "table": [
         {
           "citations": {
-            "all": 2850,
-            "since_2021": 2774
+            "all": 2868,
+            "since_2021": 2792
           }
         },
         {
@@ -374,23 +374,23 @@
         },
         {
           "year": 2022,
-          "citations": 205
+          "citations": 204
         },
         {
           "year": 2023,
-          "citations": 297
+          "citations": 298
         },
         {
           "year": 2024,
-          "citations": 560
+          "citations": 561
         },
         {
           "year": 2025,
-          "citations": 772
+          "citations": 762
         },
         {
           "year": 2026,
-          "citations": 825
+          "citations": 851
         }
       ]
     },
@@ -461,7 +461,7 @@
         "author_id": "FAJB0rMAAAAJ",
         "affiliations": "University of Science and Technology of China",
         "email": "Verified email at ustc.edu.cn",
-        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=FAJB0rMAAAAJ&citpid=1"
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=FAJB0rMAAAAJ&citpid=2"
       },
       {
         "name": "Jianqing Liu",
