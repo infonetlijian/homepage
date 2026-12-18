@@ -1,21 +1,21 @@
 {
   "source": "serpapi",
-  "fetched_at": "2026-12-16T14:07:31.346192+00:00",
+  "fetched_at": "2026-12-18T14:52:09.005160+00:00",
   "author_id": "ZuP2MtEAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ",
   "author_name": "Jian Li",
-  "total_citations": 2868,
+  "total_citations": 2869,
   "raw": {
     "search_metadata": {
-      "id": "6b2299cdb84bf9b9d503baab",
+      "id": "6b25489746ce67655fca52c8",
       "status": "Success",
-      "json_endpoint": "https://serpapi.com/searches/3yYJPv_pCbcg8GZlYOS6y3QqEPPIJT3XTtoUw9lkxIY/6b2299cdb84bf9b9d503baab.json",
-      "markdown_endpoint": "https://serpapi.com/searches/3yYJPv_pCbcg8GZlYOS6y3QqEPPIJT3XTtoUw9lkxIY/6b2299cdb84bf9b9d503baab.md",
-      "created_at": "2026-12-16 14:01:49 UTC",
-      "processed_at": "2026-12-16 14:01:49 UTC",
+      "json_endpoint": "https://serpapi.com/searches/2-N1_U5fxlPaoOhcoZdn0ZgkWzSzIIuJJwODbkQ1pfU/6b25489746ce67655fca52c8.json",
+      "markdown_endpoint": "https://serpapi.com/searches/2-N1_U5fxlPaoOhcoZdn0ZgkWzSzIIuJJwODbkQ1pfU/6b25489746ce67655fca52c8.md",
+      "created_at": "2026-12-18 14:52:07 UTC",
+      "processed_at": "2026-12-18 14:52:07 UTC",
       "google_scholar_author_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ&hl=en&view_op=list_works",
-      "raw_html_file": "https://serpapi.com/searches/3yYJPv_pCbcg8GZlYOS6y3QqEPPIJT3XTtoUw9lkxIY/6b2299cdb84bf9b9d503baab.html",
-      "total_time_taken": 1.0
+      "raw_html_file": "https://serpapi.com/searches/2-N1_U5fxlPaoOhcoZdn0ZgkWzSzIIuJJwODbkQ1pfU/6b25489746ce67655fca52c8.html",
+      "total_time_taken": 1.06
     },
     "search_parameters": {
       "engine": "google_scholar_author",
@@ -116,7 +116,7 @@
         "authors": "J Li, K Xue, J Liu, Y Zhang",
         "publication": "IEEE Wireless Communications Letters 9 (11), 1904-1908, 2020",
         "cited_by": {
-          "value": 125,
+          "value": 126,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18404178649641265770",
           "serpapi_link": "https://serpapi.com/search.json?cites=18404178649641265770&engine=google_scholar&hl=en",
           "cites_id": "18404178649641265770"
@@ -338,8 +338,8 @@
       "table": [
         {
           "citations": {
-            "all": 2868,
-            "since_2021": 2792
+            "all": 2869,
+            "since_2021": 2793
           }
         },
         {
@@ -382,7 +382,7 @@
         },
         {
           "year": 2024,
-          "citations": 561
+          "citations": 562
         },
         {
           "year": 2025,
@@ -506,7 +506,7 @@
         "author_id": "cs45mqMAAAAJ",
         "affiliations": "Chair Professor of Internet of Things, City University of Hong Kong",
         "email": "Verified email at cityu.edu.hk",
-        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=cs45mqMAAAAJ&citpid=1"
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=cs45mqMAAAAJ&citpid=2"
       },
       {
         "name": "Xuanbo Huang",
