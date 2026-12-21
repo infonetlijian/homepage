@@ -1,21 +1,21 @@
 {
   "source": "serpapi",
-  "fetched_at": "2026-12-18T14:52:09.005160+00:00",
+  "fetched_at": "2026-12-21T06:48:38.625632+00:00",
   "author_id": "ZuP2MtEAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ",
   "author_name": "Jian Li",
-  "total_citations": 2869,
+  "total_citations": 2896,
   "raw": {
     "search_metadata": {
-      "id": "6b25489746ce67655fca52c8",
+      "id": "6b28cbc1602a0ce15e9451ff",
       "status": "Success",
-      "json_endpoint": "https://serpapi.com/searches/2-N1_U5fxlPaoOhcoZdn0ZgkWzSzIIuJJwODbkQ1pfU/6b25489746ce67655fca52c8.json",
-      "markdown_endpoint": "https://serpapi.com/searches/2-N1_U5fxlPaoOhcoZdn0ZgkWzSzIIuJJwODbkQ1pfU/6b25489746ce67655fca52c8.md",
-      "created_at": "2026-12-18 14:52:07 UTC",
-      "processed_at": "2026-12-18 14:52:07 UTC",
+      "json_endpoint": "https://serpapi.com/searches/qBqoDRDaVPcN0ZZdjIJ5PJS3BcJksggTQJ5MamNPYGg/6b28cbc1602a0ce15e9451ff.json",
+      "markdown_endpoint": "https://serpapi.com/searches/qBqoDRDaVPcN0ZZdjIJ5PJS3BcJksggTQJ5MamNPYGg/6b28cbc1602a0ce15e9451ff.md",
+      "created_at": "2026-12-21 06:48:33 UTC",
+      "processed_at": "2026-12-21 06:48:33 UTC",
       "google_scholar_author_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ&hl=en&view_op=list_works",
-      "raw_html_file": "https://serpapi.com/searches/2-N1_U5fxlPaoOhcoZdn0ZgkWzSzIIuJJwODbkQ1pfU/6b25489746ce67655fca52c8.html",
-      "total_time_taken": 1.06
+      "raw_html_file": "https://serpapi.com/searches/qBqoDRDaVPcN0ZZdjIJ5PJS3BcJksggTQJ5MamNPYGg/6b28cbc1602a0ce15e9451ff.html",
+      "total_time_taken": 4.73
     },
     "search_parameters": {
       "engine": "google_scholar_author",
@@ -60,7 +60,7 @@
         "authors": "J Li, M Wang, K Xue, R Li, N Yu, Q Sun, J Lu",
         "publication": "IEEE Transactions on Communications 70 (10), 6748-6763, 2022",
         "cited_by": {
-          "value": 208,
+          "value": 210,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1242018360737215654",
           "serpapi_link": "https://serpapi.com/search.json?cites=1242018360737215654&engine=google_scholar&hl=en",
           "cites_id": "1242018360737215654"
@@ -116,7 +116,7 @@
         "authors": "J Li, K Xue, J Liu, Y Zhang",
         "publication": "IEEE Wireless Communications Letters 9 (11), 1904-1908, 2020",
         "cited_by": {
-          "value": 126,
+          "value": 127,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18404178649641265770",
           "serpapi_link": "https://serpapi.com/search.json?cites=18404178649641265770&engine=google_scholar&hl=en",
           "cites_id": "18404178649641265770"
@@ -172,7 +172,7 @@
         "authors": "Y Xing, K Xue, Y Zhang, J Han, J Li, J Liu, R Li",
         "publication": "IEEE Transactions on Wireless Communications 20 (11), 7230-7242, 2021",
         "cited_by": {
-          "value": 73,
+          "value": 74,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11661051452133058601",
           "serpapi_link": "https://serpapi.com/search.json?cites=11661051452133058601&engine=google_scholar&hl=en",
           "cites_id": "11661051452133058601"
@@ -186,7 +186,7 @@
         "authors": "Y Xing, K Xue, Y Zhang, J Han, J Li, DSL WeiMember",
         "publication": "IEEE/ACM Transactions on Networking 31 (5), 2297-2312, 2023",
         "cited_by": {
-          "value": 62,
+          "value": 64,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6027588666091253018",
           "serpapi_link": "https://serpapi.com/search.json?cites=6027588666091253018&engine=google_scholar&hl=en",
           "cites_id": "6027588666091253018"
@@ -200,7 +200,7 @@
         "authors": "K Xue, X Luo, Y Ma, J Li, J Liu, DSL Wei",
         "publication": "IEEE Transactions on Vehicular Technology 71 (5), 5284-5297, 2022",
         "cited_by": {
-          "value": 62,
+          "value": 63,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6092937289549299667",
           "serpapi_link": "https://serpapi.com/search.json?cites=6092937289549299667&engine=google_scholar&hl=en",
           "cites_id": "6092937289549299667"
@@ -242,7 +242,7 @@
         "authors": "M Li, X Luo, K Xue, Y Xue, W Sun, J Li",
         "publication": "IEEE Transactions on Information Forensics and Security 19, 5911-5924, 2024",
         "cited_by": {
-          "value": 55,
+          "value": 57,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12629304879438369607",
           "serpapi_link": "https://serpapi.com/search.json?cites=12629304879438369607&engine=google_scholar&hl=en",
           "cites_id": "12629304879438369607"
@@ -256,12 +256,26 @@
         "authors": "J Han, K Xue, Y Xing, J Li, W Wei, DSL Wei, G Xue",
         "publication": "IEEE Transactions on Wireless Communications 20 (11), 7555-7567, 2021",
         "cited_by": {
-          "value": 53,
+          "value": 54,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14068103037064391506",
           "serpapi_link": "https://serpapi.com/search.json?cites=14068103037064391506&engine=google_scholar&hl=en",
           "cites_id": "14068103037064391506"
         },
         "year": "2021"
+      },
+      {
+        "title": "An efficient scheduling scheme of swapping and purification operations for end-to-end entanglement distribution in quantum networks",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZuP2MtEAAAAJ&citation_for_view=ZuP2MtEAAAAJ:NMxIlDl6LWMC",
+        "citation_id": "ZuP2MtEAAAAJ:NMxIlDl6LWMC",
+        "authors": "Z Wang, J Li, K Xue, DSL Wei, R Li, N Yu, Q Sun, J Lu",
+        "publication": "IEEE Transactions on Network Science and Engineering 11 (1), 380-391, 2023",
+        "cited_by": {
+          "value": 52,
+          "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15727405056602521194",
+          "serpapi_link": "https://serpapi.com/search.json?cites=15727405056602521194&engine=google_scholar&hl=en",
+          "cites_id": "15727405056602521194"
+        },
+        "year": "2023"
       },
       {
         "title": "S-RAN: Semantic-aware radio access networks",
@@ -278,27 +292,13 @@
         "year": "2024"
       },
       {
-        "title": "An efficient scheduling scheme of swapping and purification operations for end-to-end entanglement distribution in quantum networks",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZuP2MtEAAAAJ&citation_for_view=ZuP2MtEAAAAJ:NMxIlDl6LWMC",
-        "citation_id": "ZuP2MtEAAAAJ:NMxIlDl6LWMC",
-        "authors": "Z Wang, J Li, K Xue, DSL Wei, R Li, N Yu, Q Sun, J Lu",
-        "publication": "IEEE Transactions on Network Science and Engineering 11 (1), 380-391, 2023",
-        "cited_by": {
-          "value": 51,
-          "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15727405056602521194",
-          "serpapi_link": "https://serpapi.com/search.json?cites=15727405056602521194&engine=google_scholar&hl=en",
-          "cites_id": "15727405056602521194"
-        },
-        "year": "2023"
-      },
-      {
         "title": "A connection-oriented entanglement distribution design in quantum networks",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZuP2MtEAAAAJ&citation_for_view=ZuP2MtEAAAAJ:L8Ckcad2t8MC",
         "citation_id": "ZuP2MtEAAAAJ:L8Ckcad2t8MC",
         "authors": "J Li, Q Jia, K Xue, DSL Wei, N Yu",
         "publication": "IEEE Transactions on Quantum Engineering 3, 1-13, 2022",
         "cited_by": {
-          "value": 48,
+          "value": 49,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3266038597551647746",
           "serpapi_link": "https://serpapi.com/search.json?cites=3266038597551647746&engine=google_scholar&hl=en",
           "cites_id": "3266038597551647746"
@@ -312,7 +312,7 @@
         "authors": "Y Xing, K Xue, Y Zhang, J Han, J Li, DSL Wei, R Li, Q Sun, J Lu",
         "publication": "IEEE Transactions on Wireless Communications 22 (4), 2775-2788, 2022",
         "cited_by": {
-          "value": 46,
+          "value": 47,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2750144203191482052",
           "serpapi_link": "https://serpapi.com/search.json?cites=2750144203191482052&engine=google_scholar&hl=en",
           "cites_id": "2750144203191482052"
@@ -338,8 +338,8 @@
       "table": [
         {
           "citations": {
-            "all": 2869,
-            "since_2021": 2793
+            "all": 2896,
+            "since_2021": 2820
           }
         },
         {
@@ -382,15 +382,15 @@
         },
         {
           "year": 2024,
-          "citations": 562
+          "citations": 563
         },
         {
           "year": 2025,
-          "citations": 762
+          "citations": 759
         },
         {
           "year": 2026,
-          "citations": 851
+          "citations": 879
         }
       ]
     },
@@ -437,15 +437,6 @@
         "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=xabe9rEAAAAJ&citpid=1"
       },
       {
-        "name": "Zhonghui Li",
-        "link": "https://scholar.google.com/citations?user=jzhsFoMAAAAJ&hl=en",
-        "serpapi_link": "https://serpapi.com/search.json?author_id=jzhsFoMAAAAJ&engine=google_scholar_author&hl=en",
-        "author_id": "jzhsFoMAAAAJ",
-        "affiliations": "Associate Professor, Anhui University",
-        "email": "Verified email at ahu.edu.cn",
-        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=jzhsFoMAAAAJ&citpid=4"
-      },
-      {
         "name": "Jiangping Han",
         "link": "https://scholar.google.com/citations?user=vaUdFwgAAAAJ&hl=en",
         "serpapi_link": "https://serpapi.com/search.json?author_id=vaUdFwgAAAAJ&engine=google_scholar_author&hl=en",
@@ -453,6 +444,15 @@
         "affiliations": "University of Science and Technology of China",
         "email": "Verified email at ustc.edu.cn",
         "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=vaUdFwgAAAAJ&citpid=2"
+      },
+      {
+        "name": "Zhonghui Li",
+        "link": "https://scholar.google.com/citations?user=jzhsFoMAAAAJ&hl=en",
+        "serpapi_link": "https://serpapi.com/search.json?author_id=jzhsFoMAAAAJ&engine=google_scholar_author&hl=en",
+        "author_id": "jzhsFoMAAAAJ",
+        "affiliations": "Associate Professor, Anhui University",
+        "email": "Verified email at ahu.edu.cn",
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=jzhsFoMAAAAJ&citpid=4"
       },
       {
         "name": "Lutong Chen",
