@@ -54,6 +54,32 @@
     url: ''
   - name: GB/T 7714
     url: ''
+- id: huang2026stamp
+  title: 'STAMP: Spatio-Temporal Anomaly Modeling with Adaptive Graph Sampling for Unsupervised Encrypted Malicious Traffic Detection'
+  date: '2026-12-26'
+  type: journal
+  publisher: IEEE Transactions on Networking
+  abbr: ToN
+  year: 2026
+  authors:
+  - Zixu Huang 
+  - Lutong Chen
+  - Dongfang Hu
+  - Jian Li 
+  - Kaiping Xue* 
+  selected: false
+  tags: []
+  links:
+  - name: DOI
+    url: ''
+  - name: PDF
+    url: ''
+  - name: Code
+    url: ''
+  - name: BibTeX
+    url: ''
+  - name: GB/T 7714
+    url: ''
 - id: yan2026pattern
   title: 'A Pattern-Aware Congestion Control Algorithm with Dynamic Resilience in LEO Satellite Networks'
   date: '2026-11-18'
