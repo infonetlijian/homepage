@@ -1,21 +1,21 @@
 {
   "source": "serpapi",
-  "fetched_at": "2026-12-21T06:48:38.625632+00:00",
+  "fetched_at": "2026-12-26T00:59:18.036401+00:00",
   "author_id": "ZuP2MtEAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ",
   "author_name": "Jian Li",
-  "total_citations": 2896,
+  "total_citations": 2908,
   "raw": {
     "search_metadata": {
-      "id": "6b28cbc1602a0ce15e9451ff",
+      "id": "6b2f1165246a1c783eafdd76",
       "status": "Success",
-      "json_endpoint": "https://serpapi.com/searches/qBqoDRDaVPcN0ZZdjIJ5PJS3BcJksggTQJ5MamNPYGg/6b28cbc1602a0ce15e9451ff.json",
-      "markdown_endpoint": "https://serpapi.com/searches/qBqoDRDaVPcN0ZZdjIJ5PJS3BcJksggTQJ5MamNPYGg/6b28cbc1602a0ce15e9451ff.md",
-      "created_at": "2026-12-21 06:48:33 UTC",
-      "processed_at": "2026-12-21 06:48:33 UTC",
+      "json_endpoint": "https://serpapi.com/searches/C_p2N7BGNGa1BS6vCU5m7H50Bh_0cwlwBHZjtepq15U/6b2f1165246a1c783eafdd76.json",
+      "markdown_endpoint": "https://serpapi.com/searches/C_p2N7BGNGa1BS6vCU5m7H50Bh_0cwlwBHZjtepq15U/6b2f1165246a1c783eafdd76.md",
+      "created_at": "2026-12-26 00:59:17 UTC",
+      "processed_at": "2026-12-26 00:59:17 UTC",
       "google_scholar_author_url": "https://scholar.google.com/citations?user=ZuP2MtEAAAAJ&hl=en&view_op=list_works",
-      "raw_html_file": "https://serpapi.com/searches/qBqoDRDaVPcN0ZZdjIJ5PJS3BcJksggTQJ5MamNPYGg/6b28cbc1602a0ce15e9451ff.html",
-      "total_time_taken": 4.73
+      "raw_html_file": "https://serpapi.com/searches/C_p2N7BGNGa1BS6vCU5m7H50Bh_0cwlwBHZjtepq15U/6b2f1165246a1c783eafdd76.html",
+      "total_time_taken": 0.3
     },
     "search_parameters": {
       "engine": "google_scholar_author",
@@ -60,12 +60,26 @@
         "authors": "J Li, M Wang, K Xue, R Li, N Yu, Q Sun, J Lu",
         "publication": "IEEE Transactions on Communications 70 (10), 6748-6763, 2022",
         "cited_by": {
-          "value": 210,
+          "value": 212,
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1242018360737215654",
           "serpapi_link": "https://serpapi.com/search.json?cites=1242018360737215654&engine=google_scholar&hl=en",
           "cites_id": "1242018360737215654"
         },
         "year": "2022"
+      },
+      {
+        "title": "Entanglement-assisted quantum networks: Mechanics, enabling technologies, challenges, and research directions",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZuP2MtEAAAAJ&citation_for_view=ZuP2MtEAAAAJ:JV2RwH3_ST0C",
+        "citation_id": "ZuP2MtEAAAAJ:JV2RwH3_ST0C",
+        "authors": "Z Li, K Xue, J Li, L Chen, R Li, Z Wang, N Yu, DSL Wei, Q Sun, J Lu",
+        "publication": "IEEE Communications Surveys & Tutorials 25 (4), 2133-2189, 2023",
+        "cited_by": {
+          "value": 190,
+          "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10419631633335102973",
+          "serpapi_link": "https://serpapi.com/search.json?cites=10419631633335102973&engine=google_scholar&hl=en",
+          "cites_id": "10419631633335102973"
+        },
+        "year": "2023"
       },
       {
         "title": "Temporal netgrid model-based dynamic routing in large-scale small satellite networks",
@@ -80,20 +94,6 @@
           "cites_id": "64444860288498711"
         },
         "year": "2019"
-      },
-      {
-        "title": "Entanglement-assisted quantum networks: Mechanics, enabling technologies, challenges, and research directions",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZuP2MtEAAAAJ&citation_for_view=ZuP2MtEAAAAJ:JV2RwH3_ST0C",
-        "citation_id": "ZuP2MtEAAAAJ:JV2RwH3_ST0C",
-        "authors": "Z Li, K Xue, J Li, L Chen, R Li, Z Wang, N Yu, DSL Wei, Q Sun, J Lu",
-        "publication": "IEEE Communications Surveys & Tutorials 25 (4), 2133-2189, 2023",
-        "cited_by": {
-          "value": 189,
-          "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10419631633335102973",
-          "serpapi_link": "https://serpapi.com/search.json?cites=10419631633335102973&engine=google_scholar&hl=en",
-          "cites_id": "10419631633335102973"
-        },
-        "year": "2023"
       },
       {
         "title": "Energy efficiency and traffic offloading optimization in integrated satellite/terrestrial radio access networks",
@@ -208,6 +208,20 @@
         "year": "2022"
       },
       {
+        "title": "Secure transmission by leveraging multiple intelligent reflecting surfaces in MISO systems",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZuP2MtEAAAAJ&citation_for_view=ZuP2MtEAAAAJ:zA6iFVUQeVQC",
+        "citation_id": "ZuP2MtEAAAAJ:zA6iFVUQeVQC",
+        "authors": "J Li, L Zhang, K Xue, Y Fang, Q Sun",
+        "publication": "IEEE Transactions on Mobile Computing 22 (4), 2387-2401, 2021",
+        "cited_by": {
+          "value": 62,
+          "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6461655970300581027",
+          "serpapi_link": "https://serpapi.com/search.json?cites=6461655970300581027&engine=google_scholar&hl=en",
+          "cites_id": "6461655970300581027"
+        },
+        "year": "2021"
+      },
+      {
         "title": "Building a large-scale and wide-area quantum internet based on an OSI-alike model",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZuP2MtEAAAAJ&citation_for_view=ZuP2MtEAAAAJ:4TOpqqG69KYC",
         "citation_id": "ZuP2MtEAAAAJ:4TOpqqG69KYC",
@@ -218,20 +232,6 @@
           "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3179624838368646999",
           "serpapi_link": "https://serpapi.com/search.json?cites=3179624838368646999&engine=google_scholar&hl=en",
           "cites_id": "3179624838368646999"
-        },
-        "year": "2021"
-      },
-      {
-        "title": "Secure transmission by leveraging multiple intelligent reflecting surfaces in MISO systems",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZuP2MtEAAAAJ&citation_for_view=ZuP2MtEAAAAJ:zA6iFVUQeVQC",
-        "citation_id": "ZuP2MtEAAAAJ:zA6iFVUQeVQC",
-        "authors": "J Li, L Zhang, K Xue, Y Fang, Q Sun",
-        "publication": "IEEE Transactions on Mobile Computing 22 (4), 2387-2401, 2021",
-        "cited_by": {
-          "value": 61,
-          "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6461655970300581027",
-          "serpapi_link": "https://serpapi.com/search.json?cites=6461655970300581027&engine=google_scholar&hl=en",
-          "cites_id": "6461655970300581027"
         },
         "year": "2021"
       },
@@ -338,8 +338,8 @@
       "table": [
         {
           "citations": {
-            "all": 2896,
-            "since_2021": 2820
+            "all": 2908,
+            "since_2021": 2832
           }
         },
         {
@@ -382,7 +382,7 @@
         },
         {
           "year": 2024,
-          "citations": 563
+          "citations": 564
         },
         {
           "year": 2025,
@@ -390,7 +390,7 @@
         },
         {
           "year": 2026,
-          "citations": 879
+          "citations": 885
         }
       ]
     },
@@ -488,7 +488,7 @@
         "author_id": "hxGs4ukAAAAJ",
         "affiliations": "University of Science and Technology of China",
         "email": "Verified email at ustc.edu.cn",
-        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=hxGs4ukAAAAJ&citpid=4"
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=hxGs4ukAAAAJ&citpid=5"
       },
       {
         "name": "Lan Zhang",
